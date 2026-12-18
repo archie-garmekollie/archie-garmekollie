@@ -1,6 +1,7 @@
 # Hi, I'm Archie 👋
 
-This is my space for personal projects and experiments.
+I'm learning web development by building things and sharing them here.
 
-- 🌱 Learning by building small things
-- 🛠️ First projects coming soon
+### 🚀 Projects
+
+My first web projects are on the way. I'll link them here as I finish them.
