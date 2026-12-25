@@ -1,7 +1,3 @@
-# Hi, I'm Archie 👋
+![Archie Garmekollie: cybersecurity and computer science student seeking a security internship or entry-level role](./profile-card.svg)
 
-I'm learning web development by building things and sharing them here.
-
-### 🚀 Projects
-
-My first web projects are on the way. I'll link them here as I finish them.
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/archie-garmekollie-96a872255)
